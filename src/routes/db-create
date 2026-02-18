@@ -1,0 +1,8 @@
+drop table tarefas;
+
+ CREATE TABLE tarefas (
+  id   VARCHAR (9) PRIMARY KEY,
+  titulo VARCHAR(100) NOT NULL,
+  estado varchar(100) not null,
+  concluido boolean not null,
+);
